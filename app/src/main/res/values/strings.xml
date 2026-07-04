@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">聊天消息监控</string>
+    <string name="accessibility_service_description">用于监控指定聊天群组的新消息，所有数据仅本地存储及用户指定的TCP转发，不会用于其他用途。</string>
+</resources>
